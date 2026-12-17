@@ -1,0 +1,9 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments & cache
+venv/
+.venv/
+__pycache__/
+.env
+
